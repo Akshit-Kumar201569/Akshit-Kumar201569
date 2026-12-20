@@ -1,10 +1,2 @@
 Hi 👋 I'm Akshit  
-Aspiring Full Stack Developer | Frotend Developer  
-
-🔹 Tech: HTML,CSS,JS 
-🔹 Current Focus: Clean Architecture & UI Animations |  Web Applications 
-
-📌 Featured Projects:
-- WebProject-Login
-- Habit Tracker App
-- Weather App (API + Compose)
+Aspiring Data Analyst | B.Tech in Information Technology | Excel, SQL & Python | Exploring Data Science 
